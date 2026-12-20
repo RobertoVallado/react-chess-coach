@@ -38,7 +38,7 @@ An interactive React-based chess coaching application designed to help players i
 
 3. Add the Stockfish WebAssembly binary:
 
-   The `stockfish.wasm` and `stockfish.js` files exceed GitHub's file size limit and are not included in the repository. Download them from the [Stockfish releases](https://github.com/official-stockfish/stockfish) or the `stockfish` npm package and place them in the `public/` directory:
+   Nothing to do: the build copies the lite single-thread engine from the `stockfish` npm package into `public/` (ignored by git).
 
 ## Usage
 <!-- TODO: Implement Docker for transferability and dev env -->

@@ -10,12 +10,9 @@ function stockfishPlugin() {
       const bin = resolve('node_modules/stockfish/bin')
       const pub = resolve('public')
 
-      // Prefer full single-thread WASM, fall back to lite, then asm.js
+      // The lite single-thread build: 7 MB, under GitHub's 100 MB file limit (the full one is 113 MB).
       const candidates = [
-        ['stockfish-18-single.js',      'stockfish-18-single.wasm'],
-        ['stockfish-18-lite-single.js', 'stockfish-18-lite-single.wasm'],
-        ['stockfish-18-asm.js',          null],
-        ['stockfish.js',                 'stockfish.wasm'],
+        ['stockfish-18-lite-single.js', 'stockfish-18-lite-single.wasm']
       ]
 
       for (const [jsFile, wasmFile] of candidates) {
@@ -39,6 +36,6 @@ function stockfishPlugin() {
 }
 
 export default defineConfig({
-  base: '/react-chess-coach/',
+  base: "/",
   plugins: [react(), stockfishPlugin()],
 })
