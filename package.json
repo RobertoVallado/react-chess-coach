@@ -7,7 +7,6 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "postinstall": "node -e \"const fs=require('fs');const src='node_modules/stockfish/bin';const dst='public';fs.mkdirSync(dst,{recursive:true});fs.copyFileSync(src+'/stockfish.js',dst+'/stockfish.js');fs.copyFileSync(src+'/stockfish.wasm',dst+'/stockfish.wasm');\"",
     "deploy": "npm run build && gh-pages -d dist"
   },
   "dependencies": {

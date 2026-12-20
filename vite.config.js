@@ -10,7 +10,7 @@ function stockfishPlugin() {
       const bin = resolve('node_modules/stockfish/bin')
       const pub = resolve('public')
 
-      // Prefer full single-thread WASM, fall back to lite, then asm.js
+      // The lite single-thread build: 7 MB, under GitHub's 100 MB file limit (the full one is 113 MB).
       const candidates = [
         ['stockfish-18-lite-single.js', 'stockfish-18-lite-single.wasm']
       ]
