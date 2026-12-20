@@ -13,7 +13,7 @@ const Footer = () => {
         <div className="flex flex-1 justify-center md:justify-start">
           <KoFiButton
             color="#f06f52"
-            id="H2H2OBC05"
+            id="F0I82CSISG"
             label="Donate"
             radius="12px"
           />
