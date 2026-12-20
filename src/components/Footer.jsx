@@ -17,7 +17,7 @@ const Footer = () => {
           <div className="kofi-container">
             <KoFiButton
               color="#f06f52"
-              id="H2H2OBC05"
+              id="F0I82CSISG"
               label="Donate"
               radius="12px"
             />
