@@ -27,3 +27,6 @@ public/stockfish.js
 # Claude Code
 .claude/
 CLAUDE.md
+
+# Tool temp files
+tmpclaude-*
